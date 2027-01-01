@@ -2,7 +2,7 @@
   "name": "tomebert-site-checks",
   "private": true,
   "dependencies": {
-    "playwright": "1.65.1"
+    "playwright": "1.66.1"
   },
   "scripts": {
     "test": "node smoke.mjs"
